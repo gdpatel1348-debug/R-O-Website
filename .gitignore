@@ -1,5 +1,7 @@
-﻿node_modules/
+node_modules/
 .next/
+.local-db/
+tsconfig.tsbuildinfo
 .env
 .env.local
 .env*.local
